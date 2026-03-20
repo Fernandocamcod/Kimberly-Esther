@@ -1,0 +1,104 @@
+:root {
+    --bg: #05011a;
+    --celeste: #00f3ff;
+    --morado: #9d00ff;
+    --azul: #0077ff;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: white;
+    font-family: 'Arial Black', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.laser-bg {
+    position: absolute;
+    width: 100%; height: 100%;
+    background: repeating-linear-gradient(45deg, rgba(0,243,255,0.05) 0 2px, transparent 2px 20px);
+    z-index: -1;
+}
+
+#game-container {
+    width: 360px;
+    height: 650px;
+    background: rgba(10, 10, 32, 0.95);
+    border: 4px solid var(--celeste);
+    border-radius: 40px;
+    box-shadow: 0 0 30px var(--azul);
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/* LOGO REDONDEADO SOLICITADO */
+.logo-area {
+    background: white;
+    padding: 5px;
+    border-radius: 50%; 
+    margin: 10px auto;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px var(--celeste);
+    border: 4px solid var(--azul);
+}
+
+.logo-img {
+    width: 85%;
+    height: 85%;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.screen { display: none; flex-direction: column; height: 100%; }
+.active { display: flex; }
+
+.banner-trivia {
+    border: 3px solid var(--celeste);
+    background: linear-gradient(90deg, var(--morado), var(--azul));
+    transform: rotate(-3deg);
+    padding: 10px;
+    margin: 15px 0;
+    box-shadow: 0 0 15px var(--morado);
+}
+
+.school-tag { font-size: 11px; color: var(--celeste); margin-bottom: 20px; }
+
+input {
+    width: 100%; padding: 12px; margin: 8px 0;
+    background: rgba(255,255,255,0.05); border: 2px solid var(--azul);
+    border-radius: 10px; color: white; box-sizing: border-box;
+}
+
+.btn-main {
+    padding: 15px; border: none; border-radius: 50px;
+    font-weight: bold; cursor: pointer; text-transform: uppercase;
+    margin-top: 15px; background: var(--celeste); color: black; 
+    box-shadow: 0 0 15px var(--celeste);
+}
+
+.btn-opt {
+    background: rgba(0,119,255,0.1); border: 2px solid var(--azul);
+    color: white; border-radius: 10px 30px; margin: 6px 0;
+    text-align: left; padding: 15px; cursor: pointer; transition: 0.3s;
+}
+
+.btn-opt:hover { background: var(--azul); }
+
+.header-game { display: flex; justify-content: space-between; padding: 10px; }
+#timer-ui { font-size: 24px; color: var(--celeste); margin: 15px 0; }
+#question-txt { height: 70px; font-size: 18px; margin-bottom: 20px; }
+
+.repair-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; }
+.box-repair { width: 85px; height: 85px; border-radius: 10px; cursor: pointer; }
